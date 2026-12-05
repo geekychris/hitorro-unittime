@@ -1,0 +1,5 @@
+stack: maven-library
+commands:
+  verify: mvn -B -s settings.xml verify
+environment:
+  env: {TZ: UTC}
